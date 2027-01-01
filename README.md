@@ -14,7 +14,7 @@ FOR DEVS ON ARCH:
 
 ## Run it
 ```bash
-git clone [your repo link]
+git clone https://github.com/hyxhlo/fromthedark
 cd deep-age
 npm install
 npm run dev
