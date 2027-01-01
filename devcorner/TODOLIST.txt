@@ -1,0 +1,4 @@
+[TODOLIST]
+[1] create hexagonal prism class using three.js
+[2] create multiple
+[3] LET THERE BE LIGHT
