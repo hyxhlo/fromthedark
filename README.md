@@ -5,7 +5,9 @@ A small game based on realism.
 
 
 
-FOR DEVS ON ARCH:
+
+
+### For devs:
 
 ## Requirements
 - Node.js 
