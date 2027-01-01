@@ -17,9 +17,9 @@ const camera = new THREE.PerspectiveCamera( 45, window.innerWidth / window.inner
 camera.position.set(0, 20, 20);
 
 //Creates test hexagon
-const hex1 = new Hex( 0, 0, 0, 0xff0000 );
-const hex2 = new Hex( 8.66025403784, 0, 0, 0xff00ff );
-const hex3 = new Hex( 8.66025403784/2, 0, 30/4, 0x00ff00 );
+const hex1 = Hex( 0, 0, 0, 0xff0000 );
+const hex2 = Hex( 8.66025403784, 0, 0, 0xff00ff );
+const hex3 = Hex( 8.66025403784/2, 0, 30/4, 0x00ff00 );
 
 
 
