@@ -1,0 +1,10 @@
+import * as THREE from 'three'
+
+export function Hex( posX, posY, hexTexture ) {
+    //Creates hexagon
+    newHex = new THREE.Mesh( 
+        new THREE.CylinderGeometry( 5, 5, 10, 6 ), 
+        new THREE.MeshBasicMaterial( { color: 0xffff00 } )
+        );
+    return newHex;
+}

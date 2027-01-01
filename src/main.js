@@ -1,4 +1,5 @@
 import * as THREE from 'three'
+import { Hex } from './base/hex.js'
 
 //Creates the main scene
 const scene = new THREE.Scene();
@@ -18,9 +19,9 @@ camera.position.set(0, 20, 20);
 
 
 //Creates test hexagon
-const geometry = new THREE.CylinderGeometry( 5, 5, 10, 6 );
-const material = new THREE.MeshBasicMaterial( { color: 0xffff00 } );
-const hex = new THREE.Mesh( geometry, material );
+
+const hex = new Hex(0,0,0xffff00);
+
 
 
 camera.lookAt( hex.position );
@@ -30,10 +31,10 @@ scene.add( hex );
 
 //Render loop
 function animate() {
-  requestAnimationFrame( animate );
+  
+    requestAnimationFrame( animate );
 
-  hex.rotation.x += 0.01;
-  hex.rotation.y += 0.01;
+
 
   //Render the scene from the camera's perspective
   renderer.render( scene, camera );
