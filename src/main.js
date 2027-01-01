@@ -16,18 +16,21 @@ const camera = new THREE.PerspectiveCamera( 45, window.innerWidth / window.inner
 //Sets position
 camera.position.set(0, 20, 20);
 
-
-
 //Creates test hexagon
+const hex1 = new Hex( 0, 0, 0, 0xff0000 );
+const hex2 = new Hex( 8.66025403784, 0, 0, 0xff00ff );
+const hex3 = new Hex( 8.66025403784/2, 0, 30/4, 0x00ff00 );
 
-const hex = new Hex(0,0,0xffff00);
 
 
 
-camera.lookAt( hex.position );
+//Adds the hexs to the scene
+scene.add( hex1 );
+scene.add( hex2 );
+scene.add( hex3 );
 
-//Adds the hex to the scene
-scene.add( hex );
+//points camera
+camera.lookAt( hex1.position );
 
 //Render loop
 function animate() {
