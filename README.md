@@ -17,7 +17,7 @@ A small game based on realism.
 ## Run it
 ```bash
 git clone https://github.com/hyxhlo/fromthedark fromthedark-repo
-cd deep-age
+cd fromthedark-repo
 npm install
 npm run dev
 ```
