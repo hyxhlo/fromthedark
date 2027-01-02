@@ -1,9 +1,8 @@
 import * as THREE from 'three'
-import { Hex } from './base/hex.js';
-import { mainControls } from './player/controls.js'
+import {Hex,hex_size} from './base/hex.js';
+import {mainControls} from './player/controls.js'
 
-//Game constants
-const hex_size = 5;
+
 
 //Creates the main scene + Timer
 const scene = new THREE.Scene();
