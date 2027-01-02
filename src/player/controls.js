@@ -1,5 +1,8 @@
-//Set for keys 
+//Main constants
 const keysHeld = new Set();
+
+//Game constants
+    const base_speed = 10;
 
 //Listens for what key is pressed down
 window.addEventListener("keydown", (event) => {
@@ -10,19 +13,21 @@ window.addEventListener("keyup", (event) => {
 })
 
 
+//Overlord of key binds
+export function mainControls(camera,delta){
 
-//overlord of key binds
-export function mainControls(camera){
+    //Very crude keybinds
     if (keysHeld.has("KeyW")){
-        camera.position.z -= 0.2;
+        camera.position.z -= base_speed*delta;
     }
     if (keysHeld.has("KeyS")){
-        camera.position.z += 0.2;    
+        camera.position.z += base_speed*delta;    
     }
     if (keysHeld.has("KeyA")){
-        camera.position.x -= 0.2;
+        camera.position.x -= base_speed*delta;
     }
     if (keysHeld.has("KeyD")){
-        camera.position.x += 0.2;
+        camera.position.x += base_speed*delta;
     }
+
 }
