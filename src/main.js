@@ -1,5 +1,5 @@
 import * as THREE from 'three'
-import {Hex,hex_size} from './base/hex.js';
+import {Hex,hex_radius} from './base/hex.js';
 import {mainControls} from './player/controls.js'
 
 
@@ -23,8 +23,8 @@ camera.position.set(0, 20, 20);
 
 //Creates test hexagon
 const hex1 = Hex(0, 0, 0, 0xff0000);
-const hex2 = Hex(hex_size*Math.sqrt(3), 0, 0, 0xff00ff);
-const hex3 = Hex(hex_size*Math.sqrt(3)/2, 0, hex_size*6/4, 0x00ff00);
+const hex2 = Hex(hex_radius*Math.sqrt(3), 0, 0, 0xff00ff);
+const hex3 = Hex(hex_radius*Math.sqrt(3)/2, 0, hex_radius*6/4, 0x00ff00);
 
 
 
